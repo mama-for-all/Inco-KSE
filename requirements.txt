@@ -1,0 +1,6 @@
+aiogram>=3.0
+nudenet
+Pillow
+python-dotenv
+onnxruntime
+opencv-python
